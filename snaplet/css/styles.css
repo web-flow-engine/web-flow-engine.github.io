@@ -1,4 +1,4 @@
-/* ScanVault — Engineered Shield web theme
+/* Snaplet — Engineered Shield web theme
    Mirrors the app's design system: abyssal navy substrate, hairline framing,
    emerald affirmation, sharp corners, zero blur and zero shadow. */
 
@@ -313,6 +313,16 @@ body {
   font-weight: 500;
   color: var(--primary);
   margin-bottom: var(--spacing-md);
+}
+
+.hero-subtitle {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  margin: calc(var(--spacing-md) * -1 + 4px) 0 var(--spacing-sm);
 }
 
 .hero-lede {
